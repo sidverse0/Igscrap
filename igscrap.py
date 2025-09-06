@@ -17,7 +17,7 @@ from typing import Dict, Any
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-API_TOKEN = '8315595548:AAEfhTI9Sl9FZSOIOotXF8uNuwtp1oOsCFQ'
+API_TOKEN = '8358971240:AAGUEbhwHE_Y7tiVIHglfDJ3mjRFz_a9_BA'
 
 # Environment variables for security
 LOGIN = os.getenv('INSTAGRAM_LOGIN', 'pinki_vermaa099')
@@ -345,4 +345,5 @@ if __name__ == '__main__':
         exit(1)
     
     # Run the bot
+
     asyncio.run(main())
