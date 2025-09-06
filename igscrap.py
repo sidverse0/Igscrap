@@ -5,6 +5,7 @@ import requests
 from instagrapi import Client
 from instagrapi.exceptions import LoginRequired, ChallengeRequired
 from aiogram import Bot, Dispatcher, types
+from aiogram.client.default import DefaultBotProperties
 from aiogram.filters import Command
 from aiogram.types import Message
 from aiogram.enums import ParseMode
@@ -16,13 +17,14 @@ from typing import Dict, Any
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-API_TOKEN = '8358971240:AAGUEbhwHE_Y7tiVIHglfDJ3mjRFz_a9_BA'
+API_TOKEN = '8315595548:AAEfhTI9Sl9FZSOIOotXF8uNuwtp1oOsCFQ'
 
 # Environment variables for security
 LOGIN = os.getenv('INSTAGRAM_LOGIN', 'pinki_vermaa099')
 PASSW = os.getenv('INSTAGRAM_PASSWORD', 'pinki@123')
 
-bot = Bot(token=API_TOKEN, parse_mode=ParseMode.HTML)
+# Fixed bot initialization for aiogram 3.7.0+
+bot = Bot(token=API_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 dp = Dispatcher()
 
 # Store active sessions
